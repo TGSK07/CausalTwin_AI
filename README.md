@@ -3,7 +3,7 @@
 CausalTwin answers three core decision-intelligence questions that predictive-only AI cannot:
 
 1. **WHY is the system failing?** — Discovers candidate cause-and-effect structure and highlights upstream root causes separately from downstream symptoms and correlational confounds.
-2. **WHAT happens if we intervene on a potential root cause?** — Fits a Structural Causal Model (SCM) and evaluates $P(Y \mid \operatorname{do}(X = x))$ via graph mutilation and topological downstream propagation with bootstrap 95% confidence intervals.
+2. **WHAT happens if we intervene on a potential root cause?** — Fits a Structural Causal Model (SCM) and evaluates $P(Y \mid \mathrm{do}(X = x))$ via graph mutilation and topological downstream propagation with bootstrap 95% confidence intervals.
 3. **WHAT is the smallest feasible intervention that reduces failure risk?** — Solves a constrained minimum-cost optimization problem (SciPy `brentq` / `minimize_scalar` / `SLSQP`) to identify the lowest-cost feasible action satisfying the target threshold, or reports infeasibility honestly.
 
 ---
@@ -134,5 +134,5 @@ python -m unittest tests.test_universal_ingestion -v
 | `/api/datasets/upload` | `POST` | Sanitize, semantically profile & register arbitrary CSV/TSV/XLSX |
 | `/api/datasets/{id}` | `GET` | Retrieve stored dataset profile & status |
 | `/api/discover` | `POST` | Run causal discovery (`direct_lingam`, `pc`, `bic_score`) with prior knowledge & fit SCM |
-| `/api/simulate` | `POST` | Compute $P(Y \mid \operatorname{do}(X = x))$ with downstream propagation & 95% CI |
+| `/api/simulate` | `POST` | Compute $P(Y \mid \mathrm{do}(X = x))$ with downstream propagation & 95% CI |
 | `/api/optimize` | `POST` | Solve minimum-cost feasible intervention under bounds & cost constraints |
