@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --ct-bg: #F4F5F7;
+  --ct-surface: #FFFFFF;
+  --ct-border: #E5E7EB;
+  --ct-ink: #14171D;
+  --ct-muted: #6B7280;
+  --ct-sage: #D5E5E2;
+  --ct-yellow: #FEE5A5;
+  --ct-pink: #FAD4EC;
+  --ct-lavender: #D8CEF4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background-color: var(--ct-bg);
+  color: var(--ct-ink);
+  font-family: 'Plus Jakarta Sans', Inter, system-ui, -apple-system, sans-serif;
+}
+
+/* Soft minimal light scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D1D5DB;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9CA3AF;
+}
+
+/* React Flow light pastel bento overrides */
+.react-flow__controls {
+  background: #FFFFFF !important;
+  border: 1px solid #E5E7EB !important;
+  border-radius: 14px !important;
+  box-shadow: 0 6px 20px rgba(20, 23, 29, 0.06) !important;
+  overflow: hidden;
+}
+
+.react-flow__controls-button {
+  background: #FFFFFF !important;
+  border-bottom: 1px solid #F1F3F5 !important;
+  fill: #4B5563 !important;
+  color: #4B5563 !important;
+}
+
+.react-flow__controls-button:hover {
+  background: #F4F5F7 !important;
+  fill: #14171D !important;
+}
+
+.react-flow__minimap {
+  background: #FFFFFF !important;
+  border: 1px solid #E5E7EB !important;
+  border-radius: 14px !important;
+  box-shadow: 0 6px 20px rgba(20, 23, 29, 0.05) !important;
+}
+
+.react-flow__attribution {
+  display: none !important;
+}
+
+/* Charcoal range slider */
+input[type='range'] {
+  accent-color: #14171D;
+}
